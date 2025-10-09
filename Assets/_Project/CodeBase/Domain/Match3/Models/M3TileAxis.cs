@@ -1,6 +1,6 @@
 ﻿namespace CodeBase.Domain.Match3.Models
 {
-    public enum TileAxis
+    public enum M3TileAxis
     {
         Vertical = 0,
         Horizontal = 1,

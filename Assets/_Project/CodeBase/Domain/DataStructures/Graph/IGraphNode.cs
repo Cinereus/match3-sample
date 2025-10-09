@@ -4,7 +4,7 @@ namespace CodeBase.Domain.DataStructures.Graph
 {
     public interface IGraphNode<TNodePayload>
     {
-        TNodePayload val { get; }
+        TNodePayload value { get; }
         List<GraphEdge<TNodePayload>> edges { get; }
         void Connect(GraphEdge<TNodePayload> edge);
     }

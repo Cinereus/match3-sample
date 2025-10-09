@@ -17,7 +17,7 @@ namespace CodeBase.Domain.DataStructures.Graph
             }
         }
     
-        public void Add(TGraphNode node) => _graph.TryAdd(node.val, node);
+        public void Add(TGraphNode node) => _graph.TryAdd(node.value, node);
     
         public IReadOnlyCollection<TGraphNode> GetAll() => _graph.Values;
     }
