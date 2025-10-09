@@ -36,6 +36,7 @@
 
 # Jetbrains Rider cache directory
 .idea/
+*.DotSettings
 
 # Gradle cache directory
 .gradle/
